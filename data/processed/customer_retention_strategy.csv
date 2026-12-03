@@ -1,0 +1,4 @@
+Risk_Category,Customer_Count,Key_Characteristics,Retention_Strategy,Business_Priority
+High Risk,209,"Month-to-month contracts, short tenure, higher monthly charges, limited online security and tech support","Prioritise personalised retention calls, targeted discounts, annual contract offers, online security promotions and technical support",Immediate
+Medium Risk,334,Moderate churn probability and mixed customer characteristics,"Conduct satisfaction surveys, provide service recommendations, send engagement campaigns and offer loyalty benefits",Moderate
+Low Risk,866,"Longer tenure, lower monthly charges and lower actual churn rate","Introduce loyalty rewards, referral programmes, renewal reminders and customer appreciation campaigns",Preventive

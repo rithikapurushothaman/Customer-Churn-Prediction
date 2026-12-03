@@ -1,0 +1,12 @@
+Insight,Finding
+Overall customer churn rate,26.54%
+High-risk customer count,209 customers
+High-risk actual churn rate,71.77%
+Medium-risk actual churn rate,39.52%
+Low-risk actual churn rate,10.62%
+Average tenure of high-risk customers,8.38 months
+Average monthly charges of high-risk customers,$81.59
+Most common high-risk contract,Month-to-month (100%)
+Most common high-risk payment method,Electronic check (78.47%)
+High-risk customers without online security,98.09%
+High-risk customers without tech support,96.65%
