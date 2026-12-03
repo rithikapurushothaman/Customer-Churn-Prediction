@@ -93,6 +93,30 @@ The analysis covered customer demographics, tenure, monthly charges, total charg
 
 These observations helped identify customer groups and service characteristics associated with higher churn.
 
+#### EDA Visualisations
+
+The following visualisations highlight important patterns identified during exploratory data analysis.
+
+**1. Customer Churn Distribution**
+
+![Customer Churn Distribution](visualizations/customer_churn_distribution.png)
+
+**2. Customer Tenure vs Churn**
+
+![Customer Tenure vs Churn](visualizations/tenure_vs_churn.png)
+
+**3. Monthly Charges vs Churn**
+
+![Monthly Charges vs Churn](visualizations/monthly_charges_vs_churn.png)
+
+**4. Contract Type vs Churn**
+
+![Contract Type vs Churn](visualizations/contract_vs_churn.png)
+
+**5. Payment Method vs Churn**
+
+![Payment Method vs Churn](visualizations/payment_method_vs_churn.png)
+
 ### 4. Feature Engineering
 
 Feature engineering was performed to create additional variables that could capture customer behaviour and improve predictive analysis.
