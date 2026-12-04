@@ -268,6 +268,17 @@ These recommendations are proposed business actions based on observed customer p
 5. High-risk customers had a **71.77% actual churn rate**, compared with **10.62% among low-risk customers**.
 6. Customer risk segmentation can help businesses prioritise retention efforts and allocate resources more effectively.
 
+## Source Code
+
+The `src/` directory contains reusable Python scripts developed from the project notebooks.
+
+- **data_preprocessing.py:** Handles missing values, categorical encoding, train-test splitting, and feature scaling.
+- **feature_engineering.py:** Creates additional customer features, including tenure groups, service counts, monthly charge categories, and customer profiles.
+- **customer_segmentation.py:** Assigns customers to low-, medium-, and high-risk categories based on predicted churn probabilities.
+
+Separate test scripts are included to verify the functionality of the reusable modules.
+
+
 ## Project Structure
 
 ```text
@@ -298,8 +309,21 @@ Customer-Churn-Prediction/
 │   └── 05_Machine_Learning_Models.ipynb
 │
 ├── src/
-├── visualizations/
+│   ├── data_preprocessing.py
+│   ├── feature_engineering.py
+│   ├── customer_segmentation.py
+│   ├── test_data_preprocessing.py
+│   ├── test_feature_engineering.py
+│   └── test_customer_segmentation.py
 │
+├── visualizations/
+│   ├── customer_churn_distribution.png
+│   ├── tenure_vs_churn.png
+│   ├── monthly_charges_vs_churn.png
+│   ├── contract_vs_churn.png
+│   └── payment_method_vs_churn.png
+│
+├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
@@ -341,7 +365,7 @@ source .venv/bin/activate
 ### 5. Install Dependencies
 
 ```bash
-python -m pip install pandas numpy matplotlib seaborn scikit-learn jupyter ipykernel
+python -m pip install -r requirements.txt
 ```
 
 ### 6. Launch Jupyter Notebook
